@@ -1,10 +1,5 @@
-#JET AMERICA TOKEN — Stellar asset metadata
-#Publish at https://jetamerica.pages.dev/.well-known/stellar.toml
-#IMPORTANT: "JET" is an assumed asset code. Verify the exact on-ledger
-#asset code before publishing.
 
 NETWORK_PASSPHRASE="Public Global Stellar Network ; September 2015"
-
 [DOCUMENTATION]
 ORG_NAME="JET AMERICA TOKEN"
 ORG_URL="https://jetamerica.pages.dev/"
