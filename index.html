@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#050b18">
+<meta name="description" content="JET AMERICA TOKEN — a community-inspired digital asset issued on the Stellar network.">
+<title>JET AMERICA TOKEN</title>
+<link rel="icon" type="image/png" href="/assets/jet-america-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#050b18;--blue:#42baff;--gray:#a5adba;--line:rgba(160,184,215,.2)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--navy);color:var(--gray);font-family:Inter,system-ui,sans-serif;overflow-x:hidden}
+.space{position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse at 50% 44%,rgba(20,76,130,.42),transparent 42%),radial-gradient(ellipse at 20% 75%,rgba(85,28,93,.22),transparent 34%),radial-gradient(ellipse at 85% 25%,rgba(15,69,115,.28),transparent 38%),linear-gradient(145deg,#030711,#07152b 55%,#030711)}
+.space:before,.space:after{content:"";position:absolute;inset:-20%;background-image:radial-gradient(1px 1px at 7% 17%,#fff 99%,transparent),radial-gradient(1px 1px at 22% 68%,#a9d8ff 99%,transparent),radial-gradient(2px 2px at 46% 24%,#fff 99%,transparent),radial-gradient(1px 1px at 66% 74%,#d5eaff 99%,transparent),radial-gradient(1px 1px at 82% 37%,#fff 99%,transparent),radial-gradient(1px 1px at 91% 84%,#a9d8ff 99%,transparent);background-size:390px 300px;opacity:.65;animation:stars 90s linear infinite}
+.space:after{background-size:570px 440px;opacity:.35;animation-duration:140s;animation-direction:reverse}
+@keyframes stars{to{transform:translate3d(-90px,70px,0)}}
+header{height:82px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(20px,5vw,76px);border-bottom:1px solid rgba(160,184,215,.09);background:rgba(2,7,16,.55);backdrop-filter:blur(14px);position:relative;z-index:5}
+.brand{display:flex;align-items:center;gap:13px;text-decoration:none;color:#b7c0cd;font-size:13px;font-weight:800;letter-spacing:.12em}.brand img{width:43px;height:43px;border-radius:50%;border:1px solid #355477}
+nav{display:flex;align-items:center;gap:30px}nav a,.toggle{color:#909baa;text-decoration:none;font-size:11px;letter-spacing:.13em;text-transform:uppercase;background:none;border:0;cursor:pointer}nav a:hover,.toggle:hover{color:#dcecff}
+.toggle{border:1px solid var(--line);padding:11px 16px;border-radius:30px}
+main{min-height:calc(100vh - 82px);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:40px 20px 26px;position:relative;isolation:isolate}
+.galaxy{position:absolute;width:min(76vw,780px);height:min(76vw,780px);max-height:78vh;top:48%;left:50%;transform:translate(-50%,-50%);border-radius:50%;border:1px solid rgba(78,174,255,.2);box-shadow:0 0 50px rgba(29,127,220,.12),inset 0 0 65px rgba(38,117,192,.13);pointer-events:none}
+.galaxy:before{content:"";position:absolute;inset:12%;border-radius:50%;background:conic-gradient(from 20deg,transparent 0 18%,rgba(64,166,255,.2) 25%,transparent 38%,rgba(184,87,203,.17) 56%,transparent 73%,rgba(65,165,255,.15) 88%,transparent);filter:blur(22px);animation:spin 36s linear infinite}
+.galaxy:after{content:"";position:absolute;inset:29%;border-radius:50%;border:1px solid rgba(95,190,255,.2);box-shadow:0 0 30px rgba(50,155,255,.16)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero{position:relative;z-index:2;text-align:center;width:min(100%,900px);padding:55px 0 70px}
+.eyebrow{font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:#6f829a;margin-bottom:20px}
+.title-row{display:flex;align-items:center;justify-content:center;gap:22px}
+.hero-logo{width:88px;height:88px;border-radius:50%;border:1px solid rgba(118,184,240,.5);box-shadow:0 0 32px rgba(50,155,255,.2)}
+h1{font-size:clamp(29px,5.4vw,62px);line-height:1.04;letter-spacing:.055em;color:#d4dbe4;margin:0;font-weight:800;text-shadow:0 5px 24px #000}
+.subtitle{font-size:11px;letter-spacing:.28em;margin:24px 0 29px;color:#8795a8}
+.trade{display:inline-flex;align-items:center;gap:12px;padding:15px 34px;border-radius:40px;border:1px solid #54baff;color:#dcecff;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.13em;background:rgba(2,12,27,.72);box-shadow:0 0 22px rgba(43,165,255,.2),inset 0 0 15px rgba(43,165,255,.07);transition:.25s}
+.trade:hover{transform:translateY(-3px);box-shadow:0 0 35px rgba(43,165,255,.4)}
+.flight-path{position:absolute;width:min(82vw,850px);height:min(82vw,850px);max-height:84vh;top:48%;left:50%;transform:translate(-50%,-50%);border-radius:50%;pointer-events:none;z-index:3;animation:orbit 24s linear infinite}
+.jet{position:absolute;top:0;left:50%;width:68px;height:68px;transform:translate(-50%,-50%) rotate(90deg);filter:drop-shadow(0 0 8px rgba(79,185,255,.5))}
+@keyframes orbit{from{transform:translate(-50%,-50%) rotate(0deg)}to{transform:translate(-50%,-50%) rotate(360deg)}}
+.jet svg{width:100%;height:100%;overflow:visible}
+.jet .glow{filter:drop-shadow(0 0 5px #ff9b52)}
+.info{width:min(100%,1000px);margin:0 auto 16px;position:relative;z-index:4;border:1px solid var(--line);border-radius:17px;background:rgba(3,9,20,.82);backdrop-filter:blur(14px);padding:22px 26px;display:grid;grid-template-columns:160px 1fr;gap:25px;align-items:center;transition:.3s}
+.info[hidden]{display:none}.stellar-mark{font-size:24px;font-weight:600;color:#c2ccd8;letter-spacing:-.04em;border-right:1px solid var(--line);padding-right:20px}
+.info h2{font-size:13px;color:#c1cad5;margin:0 0 8px;letter-spacing:.08em;text-transform:uppercase}
+.info p{font-size:12px;line-height:1.8;margin:0;color:#929eae}
+.meta{position:relative;z-index:4;width:min(100%,1000px);display:flex;justify-content:space-between;gap:20px;font-size:10px;color:#65758a;letter-spacing:.04em;overflow-wrap:anywhere}
+.meta strong{color:#8998aa;font-weight:500}
+footer{padding:24px;text-align:center;font-size:10px;color:#596a80;letter-spacing:.1em}
+@media(max-width:700px){header{height:auto;min-height:72px;padding:12px 17px;gap:10px;flex-wrap:wrap}.brand{font-size:10px}.brand img{width:36px;height:36px}nav{gap:13px}nav a{font-size:9px}.toggle{font-size:9px;padding:9px 11px}main{min-height:calc(100vh - 72px);padding-top:25px}.hero{padding:50px 0 60px}.title-row{gap:12px}.hero-logo{width:60px;height:60px}h1{font-size:clamp(24px,7vw,42px)}.subtitle{font-size:9px;letter-spacing:.16em}.flight-path{width:92vw;height:92vw}.jet{width:48px;height:48px}.info{grid-template-columns:1fr;gap:12px;padding:18px}.stellar-mark{border-right:0;border-bottom:1px solid var(--line);padding:0 0 12px}.meta{flex-direction:column;gap:8px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="space"></div>
+<header>
+<a class="brand" href="/"><img src="/assets/jet-america-logo.png" alt="Jet America airplane logo"><span>JET AMERICA TOKEN</span></a>
+<nav aria-label="Main navigation"><a href="/">Home</a><a href="#trade">Trade</a><a href="#stellar">Stellar</a></nav>
+<button class="toggle" id="toggle" aria-expanded="true" aria-controls="description">Hide description</button>
+</header>
+<main>
+<div class="galaxy" aria-hidden="true"></div>
+<div class="flight-path" aria-hidden="true">
+<div class="jet">
+<svg viewBox="0 0 120 120" role="img" aria-label="Animated black jet">
+<defs><linearGradient id="body" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8c9baa"/><stop offset=".35" stop-color="#202a36"/><stop offset=".7" stop-color="#05090f"/><stop offset="1" stop-color="#69798a"/></linearGradient></defs>
+<path d="M60 4 L69 39 L108 70 L106 78 L69 64 L66 101 L78 111 L77 116 L60 108 L43 116 L42 111 L54 101 L51 64 L14 78 L12 70 L51 39 Z" fill="url(#body)" stroke="#9eacbb" stroke-width="1.2"/>
+<path d="M60 12 L64 57 L60 91 L56 57 Z" fill="#aebac6" opacity=".55"/>
+<path d="M55 39 Q60 32 65 39 L63 52 L57 52 Z" fill="#111c2b" stroke="#7ecbff" stroke-width="1"/>
+<path class="glow" d="M54 8 L60 1 L66 8" fill="none" stroke="#ffad62" stroke-width="3" stroke-linecap="round"/>
+<path d="M20 73 L50 61 M100 73 L70 61" stroke="#d4e0ea" stroke-opacity=".55" stroke-width="1.5"/>
+</svg>
+</div></div>
+<section class="hero">
+<div class="eyebrow">A new horizon on the Stellar network</div>
+<div class="title-row"><img class="hero-logo" src="/assets/jet-america-logo.png" alt="White airplane on navy logo"><h1>JET AMERICA<br>TOKEN</h1></div>
+<p class="subtitle">POWERED BY STELLAR · BUILT FOR THE JOURNEY</p>
+<a class="trade" id="trade" href="https://stellar.expert/explorer/public/asset/JET-GDNOLLPGDD3SFP652HNI6USZYQYAKUPLE47ADI6ZH6E5ZHMYXUQQ6USA" target="_blank" rel="noopener noreferrer">↗ &nbsp; TRADE ON STELLAR</a>
+</section>
+<section class="info" id="description">
+<div class="stellar-mark" id="stellar">◉ &nbsp; STELLAR</div>
+<div><h2>About the Stellar blockchain</h2><p>Stellar is an open blockchain network built to make moving value around the world fast, accessible, and affordable. It supports digital assets and payments, with transactions that typically settle in a few seconds and low network fees. JET AMERICA TOKEN is presented here as a community-inspired asset issued on Stellar. This website is informational and does not represent a promise of returns or investment advice.</p></div>
+</section>
+<div class="meta"><span>ISSUER: <strong>GDNOLLPGDD3SFP652HNI6USZYQYAKUPLE47ADI6ZH6E5ZHMYXUQQ6USA</strong></span><span>FLY HIGHER · TOGETHER</span></div>
+</main>
+<footer>JET AMERICA TOKEN · AN INDEPENDENT COMMUNITY PROJECT</footer>
+<script>
+const toggle=document.getElementById('toggle'), description=document.getElementById('description');
+toggle.addEventListener('click',()=>{const willShow=description.hidden;description.hidden=!willShow;toggle.textContent=willShow?'Hide description':'Show description';toggle.setAttribute('aria-expanded',String(willShow));});
+</script>
+</body></html>
